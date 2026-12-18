@@ -1,0 +1,6 @@
+version,segundos,lecturas_por_segundo,aceleracion
+Normal (1 núcleo),2.532,4091191,1.00
+Hilos (4),2.674,3873772,0.95
+Procesos (1),2.532,4091114,1.00
+Procesos (2),1.303,7947013,1.94
+Procesos (4),0.871,11896006,2.91
